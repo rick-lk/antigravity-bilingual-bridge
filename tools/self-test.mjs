@@ -1342,6 +1342,8 @@ async function main() {
       "attacker.example",
       "x.test",
       "github.com",
+      "fsf.org",
+      "www.gnu.org",
     ]);
     const isSyntheticTestUuid = (uuid) => {
       const parts = uuid.toLowerCase().split("-");

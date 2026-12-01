@@ -124,7 +124,7 @@ After setting credentials, verify the runtime platform contracts in a **fresh co
 |- AGENTS.md                          # 100% pure English global rules
 |- hooks.json                         # PreInvocation (25s), PostToolUse (45s), PostInvocation (30s)
 `- bilingual-bridge/                  # Repository root (or junction/symlink)
-   |- LICENSE                         # MIT License
+   |- LICENSE                         # GNU Affero General Public License v3.0 (AGPL-3.0)
    |- VERSION                         # 2.9.0
    |- CHANGELOG.md                    # Release history
    |- README.md                       # Canonical English documentation (README.zh.md is gitignored)
@@ -140,4 +140,4 @@ After setting credentials, verify the runtime platform contracts in a **fresh co
 
 ## 8. License
 
-Released under the [MIT License](LICENSE).
+Released under the [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE).
