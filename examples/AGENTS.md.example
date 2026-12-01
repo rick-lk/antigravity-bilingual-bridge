@@ -1,0 +1,12 @@
+# Global Engineering Rules
+
+## Communication & Writing Style
+- Perform all reasoning, planning, technical Q&A, status updates, review summaries, and responses in clear, concise English.
+- Keep code snippets, symbols, identifiers, CLI commands, flags, environment variables, URLs, file paths, and raw error/log text exact and verbatim.
+
+## Documentation & Output Files
+- Author all human-readable documentation, reports, specifications, plans, and prose files in well-structured English Markdown (`.md`) or plain text (`.txt`).
+- Use clear, standard technical terminology consistently across headings, prose, and diagrams.
+
+## Workspace Hygiene
+- Keep project workspaces clean; avoid creating temporary scratch scripts or stray helper artifacts inside user repositories unless explicitly requested.

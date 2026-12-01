@@ -1,0 +1,13 @@
+{
+  "description": "Shared EN -> ZH technical terminology glossary injected into outbound translation prompts.",
+  "terms": {
+    "language server": "\u8bed\u8a00\u670d\u52a1\u5668\uff08language server\uff09",
+    "lifecycle hook": "\u751f\u547d\u5468\u671f\u94a9\u5b50\uff08lifecycle hook\uff09",
+    "context window": "\u4e0a\u4e0b\u6587\u7a97\u53e3\uff08context window\uff09",
+    "workspace": "\u5de5\u4f5c\u533a\uff08workspace\uff09",
+    "tool call": "\u5de5\u5177\u8c03\u7528\uff08tool call\uff09",
+    "sandbox": "\u6c99\u7bb1\uff08sandbox\uff09",
+    "subagent": "\u5b50\u4ee3\u7406\uff08subagent\uff09",
+    "transcript": "\u4f1a\u8bdd\u8bb0\u5f55\uff08transcript\uff09"
+  }
+}

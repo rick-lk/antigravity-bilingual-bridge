@@ -1,0 +1,31 @@
+{
+  "bilingual-bridge": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node bilingual-bridge/hooks/pre-invocation.mjs",
+        "timeout": 25
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node bilingual-bridge/hooks/post-tool-use.mjs",
+            "timeout": 45
+          }
+        ]
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "node bilingual-bridge/hooks/post-invocation.mjs",
+        "timeout": 30
+      }
+    ]
+  }
+}
